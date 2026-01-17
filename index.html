@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-TASK</title>
+</head>
+<body>
+    <h1>Task 1 "Table"</h1>
+    <table border="2px solid black" width="40%" height="300px">
+     <tr>
+        <th rowspan="2">Department</th>
+        <th rowspan="2">Team</th>
+        <th colspan="3">Technologies</th>
+        <!-- <th></th>
+        <th></th> -->
+     </tr>
+     <tr>
+        <!-- <td></td>
+        <td></td> -->
+        <th>FrontEnd</th>
+        <th>BackEnd</th>
+        <th>MobileApp</th>
+     </tr>
+     <tr align="center">
+        <td rowspan="3">Development</td>
+        <td>Web Team</td>
+        <td>HTML,CSS,JS</td>
+        <td>Node.js</td>
+        <td>--</td>
+     </tr>
+     <tr align="center">
+        <!-- <td></td> -->
+        <td>App Team</td>
+        <td>--</td>
+        <td>Firebase</td>
+        <td>Flutter</td>
+     </tr>
+     <tr align="center">
+        <!-- <td></td> -->
+        <td>Full Stack</td>
+        <td>React</td>
+        <td>MongoDB</td>
+        <td>React Native</td>
+     </tr>
+     <tr>
+        <td rowspan="2" align="center">Marketing</td>
+        <td align="center">SEO Team</td>
+        <td colspan="3">Search Engine Optimization</td>
+        <!-- <td></td>
+        <td></td> -->
+     </tr>
+     <tr>
+        <!-- <td></td> -->
+        <td align="center">Social Media</td>
+        <td colspan="3">Ads,Content,Campaigns</td>
+        <!-- <td></td>
+        <td></td> -->
+     </tr>
+     <tr>
+        <td align="center">Support</td>
+        <td align="center">Customer Care</td>
+        <td colspan="3">Live Chat & Email Support</td>
+        <!-- <td></td>
+        <td></td> -->
+     </tr>
+    </table>
+    
+    <h1>Task 2 "Form"</h1>
+    <form action="02.html" method="get">
+    <table border="1px solid black" width="25%" height="400px">
+        <tr>
+            <th align="center" colspan="2">Employee Registration Form</th>
+            <!-- <th></th> -->
+        </tr>
+        <tr>
+            <th><label for="">Full Name</label></th>
+            <th><input type="text" placeholder="Enter Full Name" minlength="5" maxlength="10" required size="30px" name="Username" value="" ></th>
+        </tr>
+        <tr>
+            <th><label for="">Email</label></th>
+            <th><input type="email" placeholder="Enter Your Email" required size="30px"></th>
+        </tr>
+        <tr>
+            <th><label for="">Password</label></th>
+            <th><input type="password" placeholder="Enter Your Password" minlength="5" maxlength="7" size="30px"></th>
+        </tr>
+        <tr>
+            <th><label for="">Department</label></th>
+            <td>&ensp;&ensp;<select name="Department" id="">
+                <option value="" disabled selected>Departments</option>
+                <option value="Front-End">Front-End</option>
+                <option value="Back-End">Back-End</option>
+            </select></td>
+        </tr>
+        <tr>
+            <th><label for="">Gender</label></th>
+            <th style="text-align: justify;"><input type="radio" id="Male" name="Gender" value="M"><label for="Male">Male</label><input type="radio" id="female" name="Gender" value="f"><label for="female">Female</label></th>
+        </tr>
+        <tr>
+            <th><label for="">Skills</label></th>
+            <th style="text-align: justify;"><input type="checkbox" id="Html" name="Skills" value="HTML"><label for="Html">HTMl</label><input type="checkbox" id="css" name="Skills" value="CSS"><label for="css">CSS</label><input type="checkbox" id="Java" name="Skills" value="JavaScript"><label for="Java">JavaScript</label></th>
+        </tr>
+        <tr>
+            <th><label for="">Message</label></th>
+            <th><textarea name="" id="" cols="30" rows="5"></textarea></th>
+        </tr>
+        <tr>
+            <th colspan="2"><button>Submit</button>&ensp;<input type="reset" value="Reset"></th>
+        </tr>
+    </table>
+    </form>
+
+    <h1>Task 3 "Nested List"</h1>
+    <h2>List 1</h2>
+    <ul>
+       <li>Company</li>
+       <ul type="circle">
+        <li>Management</li>
+        <ul type="square">
+            <li>CEO</li>
+            <li>CTO</li>
+        </ul>
+        <li>Departments</li>
+        <ul type="square">
+        <li>Development</li>
+        <ul type="square">
+            <Li>Frontend</Li>
+            <Li>backend</Li>
+        </ul>
+        <li>Marketing</li>
+        </ul>
+        <li>Services</li>
+         <ul type="square">
+            <li>Web Development</li>
+            <li>Mobile Apps</li>
+         </ul> 
+    </ul>
+        
+    <h2>List 2</h2>
+    <ul type="disc">
+       <li>Development</li>
+       <ul type="circle">
+        <li>Frontend</li>
+        <ul type="square">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <li>Backend</li>
+        <ul type="square">
+            <li>Node.Js</li>
+            <li>PHP</li>
+            <li>Python</li>
+        </ul>
+        <li>Mobile Apps</li>
+        <ul type="square">
+            <li>Flutter</li>
+            <li>React Native</li>
+        </ul>
+       </ul>
+    </ul>
+
+</body>
+</html>
